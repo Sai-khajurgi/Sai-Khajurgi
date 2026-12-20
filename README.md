@@ -32,12 +32,4 @@ An intelligent programming project designed to help students understand and eval
 
 To become a skilled **Data Scientist** and build impactful AI-powered applications.
 
-## 📺 YouTube
-
-I also share my programming and learning journey on YouTube.
-
-[Visit my YouTube Channel](https://www.youtube.com/@SaiKhajurgi)
-
----
-
 ⭐ Thanks for visiting my profile!
